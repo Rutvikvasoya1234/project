@@ -1,0 +1,9 @@
+
+{
+  "name": "Sniffer Group - Digital Marketing & Web Development Agency",
+  "description": "A premium digital agency website for Sniffer Group, providing high-end web development and marketing services with AI-powered consulting features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
